@@ -82,6 +82,8 @@ git commit -m "ST2: etapa 1 - clasificacion NOIR"
 
 Al publicar en tu propio GitHub: crea un repositorio vacío, añade el remoto que GitHub te muestre y haz `git push -u origin main`. **Nunca publiques soluciones docentes.**
 
+Definición de fuente de datos: https://rdrr.io/rforge/Epi/man/S.typh.html
+
 ## Procedencia y advertencia metodológica
 
 Datos reales: `S.typh` del paquete R `Epi` (brote *Salmonella Typhimurium*, 1996, Fionia/Dinamarca). Estudio retrospectivo de casos y controles **emparejados** por edad, sexo y residencia. Los controles fueron seleccionados; **47 casos y 89 controles entre 136 participantes no indican incidencia poblacional**. El campo `plant7` es una asociación de trazabilidad con una planta de procesado, no una confirmación microbiológica de origen.
